@@ -31,6 +31,7 @@ As a father, I wanted to create some fun games for my children, here are some AI
 - [topotest](https://github.com/commjoen/Topotest)
 - [generatedracer](https://github.com/commjoen/generatedracer)
 - [practicer](https://github.com/commjoen/Practicer)
+- [typetrainer](https://github.com/commjoen/typetrainer)
 
 ### Public projects I am happy to have contributed to
 
